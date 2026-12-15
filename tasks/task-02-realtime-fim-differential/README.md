@@ -8,7 +8,7 @@
 | **Target Host** | Rocky Linux 9.8 (`rhel-endpoint-01` - `192.168.198.132` \| Agent ID: `002`) |
 | **Target File** | `/usr/bin/tty` (Linux System Binary) |
 | **Triggered Alert** | **Rule `550` (Level 7 - Medium / Integrity Checksum Changed)** |
-| **MITRE ATT&CK Mapping** | **T1565.001** (Stored Data Manipulation) |
+| **MITRE ATT&CK Mapping** | **T1554** (Compromise Host Software Binary) |
 | **Verification Status** | **Verified in Live Lab** |
 
 ---
