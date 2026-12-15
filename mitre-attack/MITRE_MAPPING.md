@@ -10,10 +10,10 @@ This matrix maps every challenge in the **10-Task Wazuh Gauntlet** to its corres
 | :---: | :--- | :--- | :--- | :---: | :--- |
 | **01** | Cloud SIEM Audit | Persistence / PrivEsc | Create Account: Cloud Account | **T1136.003** | CloudTrail S3 Wodle $\rightarrow$ Rule `80202` (CreateUser) |
 | **01** | Cloud SIEM Audit | Defense Evasion | Valid Accounts: Cloud Accounts | **T1078.004** | CloudTrail S3 Wodle $\rightarrow$ Rule `80202` (Root ARN) |
-| **02** | Real-Time FIM | Impact | Stored Data Manipulation | **T1565.001** | Inotify Differential FIM $\rightarrow$ Rule `550` (`/usr/bin/tty`) |
+| **02** | Real-Time FIM | Persistence | Compromise Host Software Binary | **T1554** | Inotify Differential FIM $\rightarrow$ Rule `550` (`/usr/bin/tty`) |
 | **03** | Detection Engineering | Discovery | System Owner/User Discovery | **T1033** | Custom Rule `100025` (PCRE2 `whoami /priv`) |
 | **03** | Detection Engineering | Credential Access | OS Credential Dumping: /etc/passwd and /etc/shadow | **T1003.008** | Custom Rule `100025` (PCRE2 `cat /etc/shadow`) |
-| **04** | Threat Intelligence | Execution | Exploitation for Client Execution | **T1203** | `wazuh-integratord` VirusTotal API $\rightarrow$ Rule `87105` |
+| **04** | Threat Intelligence | Command and Control | Ingress Tool Transfer | **T1105** | `wazuh-integratord` VirusTotal API $\rightarrow$ Rule `87105` |
 | **05** | Active Defense | Credential Access | Brute Force: Password Guessing | **T1110.001** | Syslog `/var/log/secure` $\rightarrow$ Rules `5712`, `5720`, `100011` |
 | **05** | Active Defense | Containment / Defense | Dynamic Firewall Dropping | — | Active Response `firewall-drop` script execution |
 | **06** | SOC Threat Hunting | Credential Access | Brute Force: Credential Spraying | **T1110.003** | DQL Query Filtering PAM Failures & SSH Brute Force |
