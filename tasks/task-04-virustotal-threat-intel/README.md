@@ -9,7 +9,7 @@
 | **Integration Daemon** | `wazuh-integratord` $\rightarrow$ VirusTotal Public/Enterprise API |
 | **Triggered Alert** | **Rule `87105` (Level 12 - High / VirusTotal Engine Alert)** |
 | **Payload Used** | Standard EICAR Antivirus Test String (`eicar.com`) |
-| **MITRE ATT&CK Mapping** | **T1203** (Exploitation for Client Execution) |
+| **MITRE ATT&CK Mapping** | **T1105** (Ingress Tool Transfer) |
 | **Verification Status** | **Verified in Live Lab** |
 
 ---
